@@ -1,4 +1,4 @@
-# DeepHand Hand Teleop
+# DeepOpen DeepHand Teleop
 
 MediaPipe webcam wrappers for producing DeepHand retargeting inputs. This repo
 does not own the optimizer, MuJoCo model, or hardware API:

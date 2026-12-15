@@ -1,0 +1,405 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DeepOpen DeepHand | 柔性五指灵巧手 · 产品介绍与使用手册</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172437;background:#f6f7fa;font:16px/1.85 "Microsoft YaHei","PingFang SC",sans-serif;--blue:#244fbd;--line:#dae0ea}a{color:var(--blue);text-underline-offset:4px}a:hover{color:#0c3090}header{position:sticky;top:0;z-index:3;background:#14223a;color:white}header div,main{width:min(1240px,94%);margin:auto;display:flex;align-items:center;gap:20px}header div{height:64px}header a{color:white!important;text-decoration:none;font:bold 23px Consolas,monospace;letter-spacing:2px}header a:before{content:"";display:inline-block;width:23px;height:19px;background:repeating-linear-gradient(90deg,#90b8ff 0 5px,transparent 5px 8px);transform:skew(-18deg);margin-right:12px}header span{font-size:14px;color:#d9e3f8}button{cursor:pointer;font:inherit;font-size:14px;padding:6px 14px;border:1px solid var(--line);background:white;color:var(--blue);border-radius:6px}button:hover{background:#e1ecff}header button{margin-left:auto;background:transparent;color:white;border-color:#65738b}header button:hover,pre button:hover{background:#324565}main{align-items:start;gap:4%}aside{position:sticky;top:99px;width:180px;flex:none}small,b,figcaption{font:600 13px/1.6 Consolas,monospace;letter-spacing:1px}aside small{color:#66768c;padding-left:13px}nav{margin:16px 0 28px}nav a{display:block;padding:11px 13px;text-decoration:none;color:#334258;font-size:15px;border-left:2px solid var(--line)}nav a.on,nav a:hover{background:#e5edff;border-color:var(--blue);color:var(--blue)}b{color:var(--blue);margin-right:15px}aside p{font-size:14px;color:#785019;border-top:2px solid #e5a647;padding-top:12px}article{min-width:0;flex:1;padding:30px 0 80px}.hero,section{border:1px solid var(--line);background:white;padding:clamp(22px,3.2vw,46px);border-radius:12px;margin-bottom:22px;scroll-margin-top:82px}.hero{display:grid;grid-template-columns:1.45fr 1fr;align-items:center;gap:16px;background:linear-gradient(100deg,#edf3ff,white 77%);position:relative}.hero small{color:var(--blue)}h1{font-size:clamp(32px,3.4vw,49px);line-height:1.26;margin:17px 0}h1 em{font:700 1.4em/1.1 Georgia;color:#20499f;letter-spacing:-2px}.hero p{font-size:15px;color:#50617b}.hero img{mix-blend-mode:multiply;max-height:365px;object-fit:contain}.hero a{display:inline-block;padding:9px 17px;margin:8px 8px 0 0;background:var(--blue);color:white;text-decoration:none;border-radius:6px;font-size:15px}.hero a+a{background:white;color:var(--blue);border:1px solid #bccbe8}.stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;border-top:1px solid #cbd6e9;padding-top:20px;color:#53657e;font-size:13px}.stats strong{display:block;font:bold 24px/1.4 Consolas,monospace;color:#172437}h2{margin:0 0 24px;font-size:26px;line-height:1.4}h2 b{font-size:22px}h3{margin:32px 0 12px;color:#284373;font-size:20px}li{margin:9px 0}ul,ol{padding-left:24px}li::marker{color:var(--blue);font-weight:bold}blockquote,.warn{margin:20px 0;background:#eef4fe;border-left:4px solid var(--blue);padding:12px 18px}blockquote p{margin:0}.warn{background:#fff5df;border-color:#e69a28;color:#734609}.scroll{overflow:auto;margin:18px 0}table{border-collapse:collapse;width:100%;min-width:550px;font-size:14px;line-height:1.65}td,th{padding:12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}th{background:#eaf0fc;white-space:nowrap;color:#284373}tr:nth-child(even){background:#f7f9fc}#s1 td:nth-child(2){width:26%}#s1 td:nth-child(3){width:17%}#s1 td:nth-child(4){font-family:Consolas,monospace}input{width:19px;height:19px;accent-color:#18765b;cursor:pointer}tr:has(:checked){background:#e4f6ec}.track{display:flex;gap:12px;align-items:center;color:#17664f;font-size:14px}progress{flex:1;width:60px;accent-color:#18765b}img{width:100%;display:block;cursor:zoom-in}figure{margin:18px auto;max-width:750px}figcaption{text-align:center;color:#4c6282;margin:10px 0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}.pair figure{width:100%}.pair img{height:225px;object-fit:contain}pre{background:#14223a;color:#e0ebff;padding:18px;border-radius:8px;font:14px/1.75 Consolas,monospace;overflow:auto}pre button{display:block;margin:0 0 10px auto;position:sticky;right:0;background:#253955;color:white;border-color:#506381}p,li{overflow-wrap:anywhere}dialog{padding:10px;border:none;border-radius:10px;max-width:96vw;max-height:94vh}dialog::backdrop{background:#0a1528cb}dialog img{width:auto;max-width:100%;max-height:80vh;cursor:zoom-out}dialog button{display:block;margin:0 0 8px auto}
+@media(max-width:920px){main{display:block}aside{position:sticky;z-index:2;width:100%;top:64px;background:#f6f7fa}nav{display:flex;overflow:auto;margin:0}nav a{white-space:nowrap;font-size:14px;padding:9px}nav b,aside small,aside p{display:none}article{padding-top:12px}section{scroll-margin-top:122px}}
+@media(max-width:620px){header span{display:none}.hero{display:block}.hero img{height:210px;margin:15px auto}.stats{grid-template-columns:1fr 1fr}.stats strong{font-size:21px}.hero,section{padding:19px}h2{font-size:22px}.pair{display:block}.pair img{height:auto}body{font-size:15px}td,th{padding:9px}.track{gap:7px}.track button{padding:5px 8px}}
+@media print{header,aside,button,input,progress,.hero a{display:none!important}body{font-size:10pt;background:white}main,article{display:block;width:100%;padding:0}section,.hero{border:none;padding:0}section{break-before:page}pre{white-space:pre-wrap;overflow-wrap:anywhere;color:black;background:#eee}.scroll{overflow:visible}table{min-width:0;font-size:9pt}td,th{padding:5px;white-space:normal;overflow-wrap:anywhere}figure,tr,h2,h3{break-inside:avoid}h2,h3{break-after:avoid}a{color:inherit;text-decoration:none}}
+
+header a{font:700 26px/1 "Segoe UI",sans-serif;letter-spacing:-1px}header a:before{display:none}header{background:#0c2130}header a{color:#fff!important}.hero{grid-template-columns:1.3fr 1fr;background:linear-gradient(108deg,#e3f6f3,#fff 74%)}.hero figure{margin:0;mix-blend-mode:multiply}.hero small{font:700 17px "Segoe UI",sans-serif;letter-spacing:0}.hero small,.lead,b,h3{color:#006f69!important}.lead{font-size:21px!important;font-weight:600;margin:5px 0}.hero h1{letter-spacing:-1px;font-size:clamp(28px,3.3vw,48px)}body{--blue:#046963;background:#f4f7f7}nav a.on,nav a:hover,th{background:#e2f4f0;color:#095752}#s1 td:nth-child(n){width:auto;font-family:inherit}#s1 td:first-child{white-space:nowrap}#s1 table{min-width:0}.hero figcaption{font-size:11px}.hero a{padding:9px 12px}
+@media(max-width:620px){#s1 table{min-width:380px}.hero figure{margin:14px auto}.hero img{margin:0 auto}.hero a{font-size:14px}.hero small{font-size:11px}}
+@media print{.hero figure{max-width:220px}#s1 .track+div th:first-child,#s1 .track+div td:first-child{display:none}}
+
+body{background:#f4f6f6;color:#112829}header{background:#092324}header div{height:70px;max-width:1180px}header a{font:500 15px "Microsoft YaHei",sans-serif;color:#e6f2ef!important}header a:first-child{font:bold 28px "Segoe UI",sans-serif;letter-spacing:-1.5px;margin-right:auto}header a:first-child:after{content:"";display:inline-block;background:#55e1ba;width:7px;height:7px;margin-left:3px}header button{margin-left:8px;border-color:#577675}.landing{background:#092324;color:white}.wrap{width:min(1180px,92%);margin:auto}.leadbox{display:grid;grid-template-columns:1.13fr 1fr;align-items:center;gap:6%;padding:32px 0 52px}.leadbox h1{font-size:clamp(44px,5.7vw,84px);letter-spacing:-.04em;line-height:1.15;margin:20px 0 24px}.leadbox p{color:#c3d6d3;max-width:490px;font-size:17px}.landing small,.movies small{color:#6ce5c4}.leadbox figure{position:relative;width:100%;margin:0}.leadbox img{height:clamp(470px,45vw,630px);object-fit:cover;object-position:center 47%;border-radius:4px}.leadbox figcaption{position:absolute;bottom:0;background:#071b1bc9;color:white;margin:0;padding:7px 12px;font:12px/1.5 sans-serif}.cta{display:inline-block;text-decoration:none;color:#0a2927;background:#67ebc5;border-radius:4px;padding:12px 21px;margin:14px 16px 0 0;font-weight:600}.cta:hover{background:#abffe4;color:#092324}.more,.movies a{color:white;text-underline-offset:5px}.facts{display:flex;gap:9%;border-top:1px solid #395253;margin-top:40px;padding-top:22px;font-size:13px;color:#a9bfbd}.facts strong{display:block;font:600 27px/1.5 "Segoe UI",sans-serif;color:white}.showcase,.movies,.manual{padding:64px 0;scroll-margin-top:65px}.showcase small,.manual small{color:#087163}.wrap h2{font-size:clamp(29px,3vw,44px);letter-spacing:-1px;margin:8px 0 18px}.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.gallery img{aspect-ratio:4/3;object-fit:cover;border-radius:4px}.gallery figcaption{text-align:left;font-size:14px;color:#183332}.gallery span,.playlist span{float:right}.gallery figure{margin:0;width:100%}.credit{font-size:13px;opacity:.86;margin-bottom:0}.movies{background:#0d2526;color:white}.stage{display:grid;grid-template-columns:2fr 1fr;gap:26px}.screen{background:#031213;display:grid;align-items:center}.screen video{width:100%;height:clamp(350px,35vw,460px);object-fit:contain}.playlist{display:grid;gap:5px}.playlist button{border:0;border-radius:3px;background:#193637;color:white;text-align:left;padding:13px 18px;font-size:16px}.playlist b{color:#77d9bf}.playlist button[aria-pressed=true],.playlist button:hover{background:#68eaca;color:#072525}.playlist button:is(:hover,[aria-pressed=true]) b{color:#16493d}.manual{padding-bottom:0}.manual a{margin-right:18px;display:inline-block}aside{top:96px}section{scroll-margin-top:90px}#s1>figure{max-width:330px}.warn{margin-top:0}main{width:min(1180px,92%)}footer{font-size:13px}
+@media(max-width:920px){.leadbox{gap:4%}.gallery{grid-template-columns:1fr 1fr}.stage{grid-template-columns:1fr}.playlist{grid-template-columns:repeat(3,1fr)}aside{top:70px}section{scroll-margin-top:125px}.facts{gap:6%}.facts strong{font-size:22px}}
+@media(max-width:680px){header div{gap:14px;height:60px}header a{font-size:13px}header a:first-child{font-size:23px}header button{display:none}.leadbox{display:flex;flex-direction:column;padding:24px 0;gap:25px}.leadbox h1{font-size:43px}.leadbox h1 br{display:none}.leadbox img{height:111vw}.leadbox p{font-size:15px}.facts{margin-top:26px;justify-content:space-between;padding-top:12px}.showcase,.movies,.manual{padding:36px 0}.manual{padding-bottom:0}.playlist{grid-template-columns:1fr 1fr}.playlist button{font-size:14px;padding:12px 8px}.playlist b{margin-right:7px}.screen video{height:62vw}.gallery{gap:10px}.gallery figcaption{font-size:12px;letter-spacing:0}.gallery span{display:none}aside{top:60px}.manual a{font-size:14px}.leadbox h1{font-size:min(10vw,48px)}}
+@media print{header,.movies,.manual,.cta,.more,aside{display:none!important}.landing,.landing *{color:black!important;background:white!important}.leadbox img{height:310px;object-fit:contain}.leadbox figcaption{position:static}.leadbox h1{font-size:35px}.leadbox{padding:10px 0}.showcase{padding:10px 0}.gallery{grid-template-columns:repeat(4,1fr)}.gallery span{display:none}.warn{break-before:page}#s1{break-before:auto}}
+</style><body id="top"><header><div><a href="../index.html">DeepOpen</a><a href="#photos">实物图集</a><a href="#videos">演示视频</a><a href="#guide">使用手册</a><button onclick="print()">打印手册</button></div></header>
+<div class="landing"><div class="wrap leadbox"><div><small>DEEPOPEN　 /　 DEEPHAND　 /　五指腱驱版</small><h1>柔性五指<br>灵巧手</h1><p>用三路腱线驱动每根手指，独立控制卷曲、屈伸与侧摆。从两指捏取到五指包覆，用 Python 编排和记录每一次动作。</p><a class="cta" href="#videos">▶　观看演示</a><a class="more" href="#s1">查看技术参数 ↓</a>
+<div class="facts"><div><strong>15</strong>独立驱动</div><div><strong>5 V</strong>直流供电</div><div><strong>Python</strong>控制接口</div></div></div><figure><img tabindex="0" alt="五指整手与线轮实物" src="images/hand.jpg"><figcaption>整手结构示意　 /　 掌侧视图</figcaption></figure></div></div>
+<div id="photos" class="wrap showcase"><small>01　 /　 HARDWARE</small><h2>从单指到整手</h2><div class="gallery"><figure><img tabindex="0" alt="单指弯曲测试" src="images/bend.jpg"><figcaption>01　单指弯曲测试 <span>＋</span></figcaption></figure><figure><img tabindex="0" alt="柔性手指组件" src="images/modules.jpg"><figcaption>02　柔性手指组件 <span>＋</span></figcaption></figure><figure><img tabindex="0" alt="指组与掌板排布" src="images/palm.jpg"><figcaption>03　指组与掌板排布 <span>＋</span></figcaption></figure><figure><img tabindex="0" alt="机械臂末端集成" src="images/wrist.jpg"><figcaption>04　机械臂末端集成 <span>＋</span></figcaption></figure></div><p class="credit">点击照片查看指节、掌板与安装细节。图中机械臂为实验设备，实际交付内容以装箱清单为准。</p></div>
+<div class="movies" id="videos"><div class="wrap"><small>02　 /　 IN MOTION</small><h2>抓取与运动演示</h2><div class="stage"><div class="screen"><video aria-label="树莓抓取" controls playsinline muted loop preload="none"  src="videos/DeepHand-berry.mp4"></video><video aria-label="球体抓取" controls playsinline muted loop preload="none" hidden src="videos/DeepHand-ball.mp4"></video><video aria-label="高脚杯操作" controls playsinline muted loop preload="none" hidden src="videos/DeepHand-glass.mp4"></video><video aria-label="手势遥操作" controls playsinline muted loop preload="none" hidden src="videos/DeepHand-gestures.mp4"></video><video aria-label="柔顺性测试" controls playsinline muted loop preload="none" hidden src="videos/DeepHand-compliance.mp4"></video><video aria-label="单指联动" controls playsinline muted loop preload="none" hidden src="videos/DeepHand-finger.mp4"></video></div><div class="playlist"><button data-desc="观察指腹如何接近果实，以及夹取时接触位置的变化。" aria-pressed="true"><b>01</b>树莓抓取<span>▷</span></button><button data-desc="观察五指如何调整间距，沿球面形成包覆。" aria-pressed="false"><b>02</b>球体抓取<span>▷</span></button><button data-desc="观察拇指与其余手指如何配合，建立多个接触点。" aria-pressed="false"><b>03</b>高脚杯操作<span>▷</span></button><button data-desc="对照操作者的手势，观察不同手指的收放顺序。" aria-pressed="false"><b>04</b>手势遥操作<span>▷</span></button><button data-desc="观察外力作用时关节的形变与释放后的回位。" aria-pressed="false"><b>05</b>柔顺性测试<span>▷</span></button><button data-desc="观察单根腱线牵引下，中节和末节如何同步弯曲。" aria-pressed="false"><b>06</b>单指联动<span>▷</span></button></div></div><p id="description" aria-live="polite">观察指腹如何接近果实，以及夹取时接触位置的变化。</p><p class="credit">视频展示不同抓取方式与关节运动，仅作动作示意。工程版整机性能尚待实测。</p></div></div>
+<div class="wrap manual" id="guide"><small>03　 /　 USER GUIDE</small><h2>产品使用手册</h2><a href="#s4">整机快速上手 ↓</a><a href="#s2">从散件组装 ↓</a><a href="#s5">Python 开发 ↓</a><a href="#s6">故障排查 ↓</a></div><main><aside><small>手册目录　/　06</small><nav><a href="#s1"><b>01</b>产品概览</a><a href="#s2"><b>02</b>零件制作</a><a href="#s3"><b>03</b>手指装配</a><a href="#s4"><b>04</b>接线与编号</a><a href="#s5"><b>05</b>软件与标定</a><a href="#s6"><b>06</b>验收与排障</a></nav><p><strong>供电提醒</strong><br>XL330 使用 5 V 电源。严禁接入 12 V 电源。</p></aside>
+<article><p><a href="../index.html">← 切换型号</a>　<a href="files/DeepHand-Five-Print.zip">H2D 双盘工程</a>　<a href="files/DeepHand-Five-Right-STL.zip">右手 STL</a>　<a href="files/DeepHand-Five-Layout.3mf">整手排版 3MF</a>　<a href="files/DeepHand-Five-Structure.pdf">五指结构说明</a>　<a href="files/DeepHand-Five-BOM.csv">五指物料表</a>　<a href="examples/check_bus.py" download>通信脚本</a>　<a href="examples/plan.py" download>轨迹脚本</a></p><p class="warn"><strong>首次通电前</strong>　只用 5 V 电源。启动控制程序可能使电机转动，首次连接请按第 5 节先做只读检测。</p>
+<section id="s1"><h2><b>01</b>产品概览</h2><p>DeepOpen DeepHand 柔性五指灵巧手（右手）适用于机器人教学、抓取研究与控制算法开发。五根手指各有三路驱动。通过调整指根朝向与指节卷曲程度，可以从单指弯伸逐步组合出对指捏取和整手包覆动作。</p>
+<h3>三种动作如何配合</h3><figure><img tabindex="0" src="images/joints.png" alt="关节结构示意图"><figcaption>右手关节与旋转轴</figcaption></figure>
+<ul>
+<li><strong>卷曲</strong>。一根腱线带动中、末两节联动，放线后由弹性件辅助回位。两节共享驱动，不能分别指定角度。</li>
+<li><strong>前后屈伸</strong>。指根的一对腱线交替收放，控制手指靠近或离开掌心。</li>
+<li><strong>左右侧摆</strong>。另一对腱线控制指间距。配合侧置拇指，可以调整指腹接触位置。</li>
+</ul>
+<h3>实验场景</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>任务</th>
+<th>建议从这里开始</th>
+<th>观察指标</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>机器人教学</td>
+<td>单独驱动食指，再比较三路运动</td>
+<td>关节联动、回弹和线轮转向</td>
+</tr>
+<tr>
+<td>轻物抓放</td>
+<td>用拇指和食指夹取海绵，再尝试包覆软球</td>
+<td>接触位置、重复成功率和滑移</td>
+</tr>
+<tr>
+<td>控制开发</td>
+<td>用 Python 记录电机状态，逐步插值两组姿态</td>
+<td>跟随误差、回程差和电流变化</td>
+</tr>
+</tbody>
+</table></div>
+<h3>技术参数</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>配置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>结构</td>
+<td>右手，PLA 刚性骨架与 TPU 95A HF 柔性关节，腱线传动</td>
+</tr>
+<tr>
+<td>驱动</td>
+<td>15 台 DYNAMIXEL XL330-M288-T，每指 3 路</td>
+</tr>
+<tr>
+<td>通信</td>
+<td>USB 经 U2D2 转 TTL 三针，Protocol 2.0，配置速率 1 Mbps</td>
+</tr>
+<tr>
+<td>供电</td>
+<td>外接 5 V 直流稳压电源，参考容量 10 A，配 Power Hub</td>
+</tr>
+<tr>
+<td>开发环境</td>
+<td>Windows 或 Ubuntu，Python 与 DYNAMIXEL SDK</td>
+</tr>
+<tr>
+<td>反馈</td>
+<td>电机位置、速度和电流。电流不能直接换算为指尖接触力</td>
+</tr>
+</tbody>
+</table></div>
+<p>工程版尚未完成整机实测。额定抓力、负载、重复精度及寿命未定。请在固定台架上进行低位、轻物实验，避免人体接触运动部件。</p>
+<h3>首次使用检查</h3>
+<p>已装配整机可从<a href="#s4">接线与编号</a>开始。散件组装请先阅读第 2、3 节。以下为使用前检查项，实际随附配件以交付清单为准。</p>
+<div class="track"><strong id="count"></strong><progress max="5" value="0"></progress><button id="reset">重置检查</button></div><div class="scroll"><table>
+<thead>
+<tr>
+<th>完成</th><th>检查项目</th>
+<th>通过条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><input type="checkbox"></td><td>固定与断电</td>
+<td>底座稳固，断电开关随手可及，活动范围内无人手或障碍物</td>
+</tr>
+<tr>
+<td><input type="checkbox"></td><td>机械状态</td>
+<td>断电检查线轮、腱路和回弹，确认无缠绕和卡阻</td>
+</tr>
+<tr>
+<td><input type="checkbox"></td><td>供电与线束</td>
+<td>电压为 5 V，极性正确，通信与电源接口无松动</td>
+</tr>
+<tr>
+<td><input type="checkbox"></td><td>通信</td>
+<td>只读扫描能找到 ID 1 至 15，设备无告警</td>
+</tr>
+<tr>
+<td><input type="checkbox"></td><td>标定</td>
+<td>已核对本机标定记录和起始位置，完成单轴小步测试</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="s2"><h2><b>02</b>零件制作与整理</h2><p>以下以 H2D 右手双盘工程为例，仅供自制和维护时参考。使用对应工程时，请用 Bambu Studio <strong>打开项目</strong>，选择 H2D 标准 0.4 mm 喷嘴、纹理 PEI 板、0.20 mm 层高。两份工程均未内嵌 G-code，需要重新切片。以下为包内说明的估算。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>工程</th>
+<th style="text-align:right">件数</th>
+<th style="text-align:right">热床</th>
+<th style="text-align:right">用料</th>
+<th style="text-align:right">耗时</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01 · PLA 结构件</td>
+<td style="text-align:right">95</td>
+<td style="text-align:right">55 ℃</td>
+<td style="text-align:right">369.5 g</td>
+<td style="text-align:right">23 小时 04 分</td>
+</tr>
+<tr>
+<td>02 · TPU 95A HF 柔性件</td>
+<td style="text-align:right">40</td>
+<td style="text-align:right">35 ℃</td>
+<td style="text-align:right">47.4 g</td>
+<td style="text-align:right">6 小时 35 分</td>
+</tr>
+</tbody>
+</table></div>
+<p>合计 135 件、416.9 g、约 29 小时 39 分，不含干燥、清理和重打。单指打样请另存副本，仅保留对应零件，保留原朝向和 PLA 手绘支撑。TPU 按<a target="_blank" rel="noopener" href="files/DeepHand-Five-Filament.pdf">耗材说明</a>干燥，使用外置料架或匹配的直通进料路径。预览每层，检查小孔、细槽、悬空面和支撑接触处。</p>
+<div class="pair"><figure><img tabindex="0" src="images/pla.png" alt="PLA 零件排布" /><figcaption>01　PLA 结构件　＋</figcaption></figure><figure><img tabindex="0" src="images/tpu.png" alt="TPU 零件排布" /><figcaption>02　TPU 柔性件　＋</figcaption></figure></div>
+<ul>
+<li>PLA 分为底轮、棘轮、盖各 15 个，共 45 件。五指硬件和连接件 40 件，掌腕及电机架 5 件，另有 5 件装配辅助件。工装单独存放。</li>
+<li>TPU 指尖和 MCP 外皮各 5 件，46 mm 双孔内芯、内侧包覆片、外侧包覆片各 10 件。先按组件名称核数，再按指分袋。</li>
+<li>按零件目录名称辨别 INDEX、MIDDLE、RING、PINKY、THUMB。中指与无名指共用一种掌连接设计，拇指有专用件。缺件时请从对应的打印工程中单独选择并补打。</li>
+</ul>
+</section><section id="s3"><h2><b>03</b>手指装配与腱线张紧</h2><p>工作台准备卡尺、匹配螺丝头的批头、镊子、尖嘴钳、斜口钳、穿线引线、记号笔、小格盒、万用表和固定底座。断电操作，剪线时戴护目镜。</p>
+<p><strong>装配图解</strong>　下方的单指结构图用于核对腱路，结合<a href="images/routing.png">腱线放大图</a>和<a href="videos/DeepHand-finger.mp4">单指动作视频</a>检查联动。以下是根据五指结构说明整理的建议工序，具体穿孔顺序、销位、绕向、打结和圈数需按实物试配。封盖前拍下首件两侧和线轮照片。</p>
+<h3>3.1　看懂一根手指</h3><figure><img loading="lazy" tabindex="0" src="images/routing.png" alt="图 4 · 单指结构与腱线走向"><figcaption>图 4 · 单指结构与腱线走向　＋</figcaption></figure>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>传动</th>
+<th>图 4 标识</th>
+<th>从手指到电机的检查方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>中、末关节 PIP / DIP 联动</td>
+<td>A 单根弯曲腱、B 联动件、C 回弹皮筋</td>
+<td>轻拉一根线，两节一起卷曲。放松后皮筋带回</td>
+</tr>
+<tr>
+<td>指根 MCP 前后屈伸</td>
+<td>D 对拉线一对</td>
+<td>交替牵拉，指根前后偏转，另一侧顺畅放线</td>
+</tr>
+<tr>
+<td>指根 MCP 左右摆动</td>
+<td>E 对拉线一对</td>
+<td>交替牵拉，指根侧摆，指尖不应明显跟着卷曲</td>
+</tr>
+</tbody>
+</table></div>
+<p>每指 3 个驱动、5 条功能线段。对拉两端是否由同一根连续线形成要看实际固定方式，先别裁成 25 根等长线。拇指侧装，根部对应 CMC，远端为 MP / IP，单独确认方向。</p>
+<h3>3.2　机械装配检查表</h3>
+<ol>
+<li><strong>清件试配</strong>。清除硬壳、滚动面、导线槽和轴承座残余支撑。透光检查通孔，用废线试穿。TPU 有层裂、缺壁或孔道粘死就重打。轴承平压入座，受力在配合圈，检查转动是否顺畅。</li>
+<li><strong>桌面排指</strong>。按掌端到指尖摆好 FingerEnd、FingerMid、FingerTip，左右护片按 L/R 分开。先核对两个滚动关节的接触面及 TPU 内芯孔位。用工装对齐，试插销定位，确认内外柔性片不扭转。不要强敲错位销。</li>
+<li><strong>检查联动和回弹</strong>。按图 4B、4C 核对连杆与皮筋固定点。手动缓慢弯伸，观察中节和末节是否连续滚动，松手看回位。若只折末节，先查联动件、销和柔性片。</li>
+<li><strong>装指根并穿线</strong>。将食指专用连接件与指根配合，检查两个方向都能摆动。沿图 4A、D、E 逐组走线，利用光滑金属销导向，避开螺纹和壳边。每穿一组立即手拉验证，线尾分别标“卷、屈、伸、左、右”。先留余量，外皮和指尖套最后检查有无夹线。</li>
+<li><strong>预配电机架</strong>。先按第 4 节逐台写 ID，再断电固定。五面电机架每面服务一指。按电机架分层，上层卷指、中层前后、下层侧摆。按实际姿态和试拉结果核对，保留插头和棘轮操作空间。</li>
+<li><strong>合掌前理线</strong>。先摆放五个指组，检查拇指对掌方向。让每指线束进入对应电机面，电线与活动腱分开。合拢 PalmTOP / PalmBOT 前逐根抽拉，用照片记录路径。若锁紧后摩擦变大，重新开掌查夹线。</li>
+<li><strong>装线轮并张紧</strong>。核对 BaseSpool、Ratchet、SpoolCover 配合及舵盘固定。手指放在自然位，电机保留双向余量。对拉组要做到收一边时另一边释放。先消除明显松弛，再小步调棘轮，每次调完走完整个可用行程。若松手仍偏向一侧，先平衡两侧张力。</li>
+<li><strong>复制与复检</strong>。首指连续手动弯伸 10 次无脱槽、卡滞或明显迟滞后，再复制其余各指。装好防护盖再复查。保留可重张紧的线尾，确认不会卷入相邻轮后再修剪。</li>
+</ol>
+</section><section id="s4"><h2><b>04</b>接线和写入 ID</h2><p>接线前请核对下列参数，并查看<a href="images/scan.png">扫描界面</a>和<a href="images/wizard.png">参数界面</a>。</p>
+<pre><code class="language-text">电脑 ─ USB 数据线 ─ U2D2 ─ TTL 三针 ─ Power Hub ─ TTL 支路 ─ XL330
+                                        ↑
+                       单路 5 V 稳压电源，经可快速断电的开关
+</code></pre>
+<p>XL330 推荐 5 V，工作范围 3.7–6.0 V。Hub 额定最大 10 A，不能把高电压降为 5 V。单台在 5 V 堵转时约 1.47 A，15 台同时堵转理论合计约 22 A，远超该供电路径。<strong>禁止用整手堵转试力</strong>。出现压降、重启或持续发热立即断电。不要靠提高电压或单换更大电源解决。核对各支路线材及插头承载能力。</p>
+<ol>
+<li>固定手架，先不带腱负载。断电核对 GND、VDD、DATA，确认 Hub 只接一路输入。用表测空载电压和极性，断电后再接第一台。每次改线先断外部电源。</li>
+<li>Wizard 选实际端口、Protocol 2.0。新机优先扫 57,600 bps、ID 1，找不到再扩大扫描。保持 Torque OFF，每次只接一台新机，写入唯一 ID，设置 1,000,000 bps，按新速率回读，再贴标签。</li>
+<li>按下表接入。每根手指对应一组连续的驱动编号。每轴还需人工核对运动方向，不根据正负号猜测开合。</li>
+</ol><div class="pair"><figure><img loading="lazy" tabindex="0" src="images/scan.png" alt="ROBOTIS · 扫描设备"><figcaption>ROBOTIS · 扫描设备　＋</figcaption></figure><figure><img loading="lazy" tabindex="0" src="images/wizard.png" alt="ROBOTIS · 设备参数"><figcaption>ROBOTIS · 设备参数　＋</figcaption></figure></div>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>指组</th>
+<th style="text-align:right">卷曲</th>
+<th style="text-align:right">指根前后</th>
+<th style="text-align:right">指根侧摆</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>无名指</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">3</td>
+</tr>
+<tr>
+<td>食指</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">6</td>
+</tr>
+<tr>
+<td>拇指</td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">9</td>
+</tr>
+<tr>
+<td>中指</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">12</td>
+</tr>
+<tr>
+<td>小指</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">15</td>
+</tr>
+</tbody>
+</table></div>
+<ol start="4">
+<li>先扫单指，再整手复扫，确保 1–15 各出现一次、无硬件告警。扭矩关闭时逐轴轻动，核对当前位置变化。记录 ID、手指、正方向、自然位、两端位置及线尾照片。退出 Wizard 释放串口。</li>
+</ol>
+</section><section id="s5"><h2><b>05</b>Python 控制和标定</h2><p>使用 Python 和 DYNAMIXEL SDK 连接 DeepOpen 灵巧手。新建工作目录并在其中打开终端，按操作系统选择一组命令。</p><p><strong>Windows PowerShell</strong></p>
+<pre><code class="language-powershell">python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install numpy dynamixel-sdk pyserial
+.\.venv\Scripts\python.exe -m serial.tools.list_ports -v
+</code></pre>
+<p><strong>Ubuntu</strong></p>
+<pre><code class="language-bash">python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install numpy dynamixel-sdk pyserial
+ls -l /dev/serial/by-id/
+</code></pre>
+<p>若 Ubuntu 串口属 dialout 且当前用户无权限，执行 sudo usermod -aG dialout &quot;$USER&quot; 后重新登录，再激活虚拟环境。下文 Windows 的 python 请替换为 .\.venv\Scripts\python.exe。</p>
+<h3>5.1　先只读，再标定</h3>
+<p>将下面内容保存为当前工作目录下的 check_bus.py。运行 python check_bus.py COM5 或 python check_bus.py /dev/serial/by-id/实际设备名。此脚本只做通信查询。单指阶段将 range(1, 16) 换成 (4, 5, 6)。</p>
+<pre><code class="language-python">import sys
+from dynamixel_sdk import PortHandler, PacketHandler, COMM_SUCCESS
+
+port = PortHandler(sys.argv[1])
+sdk = PacketHandler(2.0)
+if not port.openPort():
+    raise SystemExit(&quot;无法打开串口&quot;)
+try:
+    if not port.setBaudRate(1000000):
+        raise SystemExit(&quot;波特率设置失败&quot;)
+    for mid in range(1, 16):
+        model, result, error = sdk.ping(port, mid)
+        if result != COMM_SUCCESS or error:
+            print(mid, &quot;异常&quot;, sdk.getTxRxResult(result), sdk.getRxPacketError(error))
+        else:
+            print(mid, &quot;在线，型号编号&quot;, model)
+finally:
+    port.closePort()
+</code></pre>
+<h3>5.2　逐轴标定与试动</h3>
+<ol><li>确认 15 个 ID 均在线。关闭 Python 串口连接，打开 DYNAMIXEL Wizard，保持扭矩关闭，检查每轴的当前位置和工作模式。</li>
+<li>将手指置于自然位，按第 4 节的编号逐轴记录自然位置。缓慢活动对应关节，在无卡滞范围内往返两次，记录每轴的最小值、最大值和正向动作。遇到数值跨零跳变、行程不变或相邻手指被牵动时，先检查线轮和腱路。</li>
+<li>按 ID 1 至 15 的顺序将实测数据保存到本机 JSON 文件中。用 current 记录 15 个当前位置，用 limits 记录 15 对从小到大的行程边界。所有输入须使用同一位置单位，换线或重新张紧后请重新标定。</li>
+<li>首次通电试动时，在 Wizard 中仅选择一个轴。扭矩关闭时确认工作模式和限流、限速设置，目标位置设为当前位置。确认手指周围无人或障碍后，仅使能该轴，小步移动并观察反馈。试动完成后关闭扭矩。若有持续过流、卡滞或异常发热，立即切断外部电源。</li></ol>
+<h3>5.3　用 Python 规划单轴动作</h3>
+<p>以下示例只计算轨迹，不连接设备。以食指卷曲轴 ID 4 为例，每次移动全行程的 2%，两端各预留 10%。返回 11 帧目标位置，单位与输入一致。</p>
+<pre><code class="language-python">import numpy as np
+
+def plan_step(current, limits, motor_id=4, direction=1):
+    q = np.asarray(current, dtype=float)
+    bounds = np.asarray(limits, dtype=float)
+    if q.shape != (15,) or bounds.shape != (15, 2):
+        raise ValueError(&quot;检查轴数&quot;)
+    if motor_id not in range(1, 16) or direction not in (-1, 1):
+        raise ValueError(&quot;检查 ID 和方向&quot;)
+    lo, hi = bounds.T
+    if not np.isfinite(bounds).all() or not np.isfinite(q).all() or np.any(hi &lt;= lo):
+        raise ValueError(&quot;无效标定&quot;)
+    start = (q - lo) / (hi - lo)
+    if np.any((start &lt; 0.1) | (start &gt; 0.9)):
+        raise ValueError(&quot;先人工核实各轴距端点的余量&quot;)
+    goal = start.copy()
+    goal[motor_id - 1] += direction * 0.02
+    if np.any((goal &lt; 0.1) | (goal &gt; 0.9)):
+        raise ValueError(&quot;目标超出试动区间&quot;)
+    return lo + np.linspace(start, goal, 11) * (hi - lo)
+</code></pre>
+<p>将代码保存为 plan.py。调用 plan_step(current, limits, motor_id=4, direction=1)，检查输出的第 4 列是否符合预期，其余 14 列应保持原值。反向运动可指定 direction=-1。</p><p>联机控制时，先退出 Wizard，确认实际工作模式、位置单位、速度限制和扭矩状态。逐帧写入目标位置前应回读当前状态，核对实际位置与上一帧目标。通信中断、跟随误差持续增大或腱线脱槽时停止动作并断电。完成单轴测试后再组合多指姿态。</p></section><section id="s6"><h2><b>06</b>验收和故障排查</h2><div class="scroll"><table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>建议通过条件</th>
+<th>失败时先查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单指断电</td>
+<td>连续 10 次卷曲回弹，侧摆无刮擦</td>
+<td>护片方向、滚动面、皮筋、导销和夹线</td>
+</tr>
+<tr>
+<td>整手通信</td>
+<td>重启两次，15 轴全部在线</td>
+<td>新机重号、波特率、端口占用、支路压降</td>
+</tr>
+<tr>
+<td>单轴带电</td>
+<td>每轴小步往返，动作与记录一致</td>
+<td>ID 对应关系、线轮绕向、预紧和标定</td>
+</tr>
+<tr>
+<td>整手空载</td>
+<td>慢速张合 20 次无掉线、跳齿或异常温升</td>
+<td>分组动作排查供电、磨线及过紧关节</td>
+</tr>
+<tr>
+<td>轻物抓放</td>
+<td>桌面低位用海绵块捏放 10 次，记录成功数和滑落位置</td>
+<td>先看拇指对位、指腹接触和回差，再调整控制参数</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>维护记录模板</strong>。每次换线、重张紧、拆轮或换舵机后重做相关检查并重新标定整手。保留原始配置便于比较。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>日期 / 版本</th>
+<th>指组 / ID</th>
+<th>销和线规格</th>
+<th>正向动作</th>
+<th>最小 / 自然 / 最大 rad</th>
+<th>空载电流和温度</th>
+<th>循环次数 / 故障</th>
+<th>照片与 JSON</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>待填</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+</section><footer>DeepOpen DeepHand　 /　 柔性五指灵巧手　 ·　 工程版 1.0</footer></article></main>
+<dialog><button>关闭 ×</button><img alt="放大预览"></dialog>
+<script>
+const all=s=>Array.from(document.querySelectorAll(s)),boxes=all('input'),key='deepopen-hand-check-1';
+let saved=[];try{saved=JSON.parse(localStorage.getItem(key)||'[]')}catch{}
+function update(){let state=boxes.map(b=>b.checked),n=state.filter(Boolean).length;document.querySelector('progress').value=n;document.querySelector('#count').textContent='已检查 '+n+' / '+boxes.length;try{localStorage.setItem(key,JSON.stringify(state))}catch{}}
+boxes.forEach((b,i)=>{b.checked=!!saved[i];b.setAttribute('aria-label',b.closest('tr').cells[1].innerText+' 已检查');b.onchange=update});update();
+document.querySelector('#reset').onclick=()=>{if(confirm('重置所有检查项？')){boxes.forEach(b=>b.checked=false);update()}};
+let modal=document.querySelector('dialog');modal.onclick=()=>modal.close();
+all('.landing img,.gallery img,article img').forEach(im=>{im.onclick=()=>{modal.querySelector('img').src=im.src;modal.showModal()};im.onkeydown=e=>{if(e.key==='Enter')im.click()}});
+all('pre').forEach(pre=>{let btn=document.createElement('button');btn.textContent='复制';btn.onclick=async()=>{let code=pre.querySelector('code');try{await navigator.clipboard.writeText(code.textContent);btn.textContent='已复制'}catch{let r=new Range();r.selectNodeContents(code);getSelection().removeAllRanges();getSelection().addRange(r);btn.textContent='已选中，请复制'}setTimeout(()=>btn.textContent='复制',1800)};pre.prepend(btn)});
+let links=all('nav a'),sections=all('section');function highlight(){let i=sections.filter(s=>s.getBoundingClientRect().top<145).length-1;if(innerHeight+scrollY>=document.body.scrollHeight-3)i=sections.length-1;links.forEach((a,j)=>{a.classList.toggle('on',i===j);if(i===j&&innerWidth<=920)a.parentElement.scrollLeft=a.offsetLeft-18})}addEventListener('scroll',highlight);highlight()
+
+const clips=all('.screen video'),options=all('.playlist button');
+let active=0;
+function choose(i){
+ clips.forEach((v,j)=>{if(i!==j)v.pause();v.hidden=i!==j;options[j].setAttribute('aria-pressed',String(i===j))});
+ active=i;document.querySelector('#description').textContent=options[i].dataset.desc;
+ clips[i].play().catch(()=>{if(active===i)document.querySelector('#description').textContent='请点击播放器播放，或用支持 MP4 的 Chrome / Edge 打开本页。'})
+}
+options.forEach((o,i)=>o.onclick=()=>choose(i));
+document.querySelector('.cta').onclick=()=>choose(active);
+clips[0].preload='metadata';
+new IntersectionObserver(entries=>{if(!entries[0].isIntersecting)clips[active].pause()},{rootMargin:'150px'}).observe(document.querySelector('.screen'));
+</script></body></html>
