@@ -11,7 +11,7 @@
 
 **16 总自由度 · 13 主动自由度 · 283 个三轴触觉单元 · 约 700 g · BOM ≈ $3,000 · 装配 < 3 小时**
 
-::ml-video{src="https://youtu.be/iURae_rHcwY"}
+视频  https://youtu.be/iURae_rHcwY
 
 *开源触觉灵巧手平台 —— 直驱低阻抗 · 原生集成触觉 · 全栈软件开放*
 
