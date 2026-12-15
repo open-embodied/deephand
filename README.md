@@ -1,8 +1,6 @@
 # DeepHand — 面向机器人学习时代的开源触觉灵巧手
 
 
-![](https://github.com/open-embodied/deephand/blob/main/images/deephand123.jpg)
-
 如何从零搭建自己的灵巧手 ：  [零搭建自己的灵巧手](https://aie.gitcc.com/embodied/deephand.html)
 
 <div align="center">
@@ -16,6 +14,8 @@
 *开源触觉灵巧手平台 —— 直驱低阻抗 · 原生集成触觉 · 全栈软件开放*
 
 第二类，以上图片为第二类，5000元人民币成本
+
+照片 ![](https://github.com/open-embodied/deephand/blob/main/images/deephand123.jpg)
 
 本项目为 UCLA RoMeLa 实验室 **MIDAS Hand** 的一比一复刻与中文社区版，项目更名为 **DeepHand**。
 
