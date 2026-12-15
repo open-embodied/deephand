@@ -1,7 +1,7 @@
 # DeepHand — 面向机器人学习时代的开源触觉灵巧手
 
 
-[](!https://github.com/open-embodied/deephand/blob/main/images/deephand123.jpg?raw=true)
+![](https://github.com/open-embodied/deephand/blob/main/images/deephand123.jpg)
 
 如何从零搭建自己的灵巧手 ：  [零搭建自己的灵巧手](https://aie.gitcc.com/embodied/deephand.html)
 
