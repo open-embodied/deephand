@@ -1,4 +1,4 @@
-# DeepHand Hand API
+# DeepOpen DeepHand API
 
 Python API for the DeepHand 13-motor Dynamixel hand (`XM335-T323-T` actuators)
 with Paxini tactile support. Provides a low-level Dynamixel client, a high-level

@@ -1,8 +1,8 @@
-### Open Source DeepHand Hand Communication Board
+### DeepOpen DeepHand Communication Board
 
 
 
-This folder contains the production files, source files, and reference documents for the Communication PCB used in the open-source DeepHand Hand project. The board was designed in Altium Designer, and the files are provided to allow users to review, modify, and manufacture the PCB.
+This folder contains the production files, source files, and reference documents for the Communication PCB used in the open-source DeepHand project. The board was designed in Altium Designer, and the files are provided to allow users to review, modify, and manufacture the PCB.
 
 
 
@@ -60,7 +60,7 @@ This folder contains the production files, source files, and reference documents
 
 #### How to order from JLCPCB
 
-1\. Go to JLCPCB order page: https://cart.jlcpcb.com/quote?spm=jlcpcb.Public.2006
+1\. Go to JLCPCB order page: use the manufacturer’s PCB quotation form.
 
 
 
@@ -127,4 +127,3 @@ This folder contains the production files, source files, and reference documents
 #### License
 
 The hardware design files are released under the CERN Open Hardware Licence Version 2 - Permissive (CERN-OHL-P v2), unless otherwise stated.
-

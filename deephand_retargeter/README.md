@@ -1,4 +1,4 @@
-# DeepHand Hand Retargeter
+# DeepOpen DeepHand Retargeter
 
 Thin DeepHand-specific wrappers around the installed `dex_retargeting` package.
 This repo owns only DeepHand retargeting configuration and output adapters; it

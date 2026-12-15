@@ -1,4 +1,4 @@
-## DeepHand Hand MuJoCo
+## DeepOpen DeepHand MuJoCo
 
 This repo contains the MuJoCo-only DeepHand whole-hand simulation.
 
