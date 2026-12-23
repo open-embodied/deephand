@@ -22,6 +22,9 @@ Photo ![](https://github.com/open-embodied/deephand/blob/main/images/deephand123
 
 This project is a one-to-one replica and Chinese community edition of the **MIDAS Hand** from the UCLA RoMeLa lab, renamed **DeepHand**.
 
+
+want by this hand??   yuanzhongqiao@deepopen.com
+wechat  gitpp88
 </div>
 
 ---
