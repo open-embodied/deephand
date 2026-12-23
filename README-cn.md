@@ -19,6 +19,10 @@
 
 本项目为 UCLA RoMeLa 实验室 **MIDAS Hand** 的一比一复刻与中文社区版，项目更名为 **DeepHand**。
 
+我们加入了软件部分的仿真
+
+想买手？？  微信 gitpp88
+
 </div>
 
 ---
