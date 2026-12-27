@@ -2,6 +2,17 @@
 
 # DeepHand — An Open-Source Tactile Dexterous Hand for the Robot Learning Era
 
+Robot Hand feels world
+# what DeepOpen add to 
+
+## sensors
+now integrates pressure, tactile, infrared and hyperspectral sensors, which greatly enhance environmental perception and object recognition accuracy, and can capture subtle physical and spectral features that traditional sensors cannot easily detect.
+
+## BCI
+
+Meanwhile, we are developing brain-controlled dexterous hands. This technology is designed to achieve more natural and precise human-machine interaction, laying a solid technical foundation for the arrival of the full robot era.
+
+
 中文  [中文](https://github.com/open-embodied/deephand/blob/main/README-cn.md)
 
 How to build your own dexterous hand from scratch: [Build Your Own Dexterous Hand from Zero](https://aie.gitcc.com/embodied/deephand.html)
