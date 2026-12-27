@@ -3,7 +3,7 @@
 # DeepHand — An Open-Source Tactile Dexterous Hand for the Robot Learning Era
 
 Robot Hand feels world
-# what DeepOpen add to 
+# What DeepOpen Do
 
 ## sensors
 now integrates pressure, tactile, infrared and hyperspectral sensors, which greatly enhance environmental perception and object recognition accuracy, and can capture subtle physical and spectral features that traditional sensors cannot easily detect.
