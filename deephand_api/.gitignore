@@ -8,3 +8,4 @@ build/
 *.pyc
 .eggs/
 *.csv
+!deephand_api/assets/pip_dip_linkage_lookup.csv
